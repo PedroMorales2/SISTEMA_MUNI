@@ -38,6 +38,8 @@ from services.email_service import EmailService
 from models.modelo_PREDICCION import get_modelo
 
 
+import utils.transport
+import utils.session
 def create_app(config_name='default'):
     """
     Factory pattern para crear la aplicación
